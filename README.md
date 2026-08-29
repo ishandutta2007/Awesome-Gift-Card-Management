@@ -44,63 +44,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-- **[VoucherCart](https://www.vouchercart.com/)**  
-
-  Gift voucher and gift card commerce platform popular with hospitality, leisure, and multi-venue businesses for branded storefronts and redemption reporting.
-
-
-
-- **[Gift Up!](https://giftup.com/)**  
-
-  Easy-to-use digital and printable gift card/voucher software for online sales, redemption, and POS integrations aimed at SMBs.
-
-
-
-- **[GiftFly](https://www.giftfly.com/)**  
-
-  Digital gifting and gift card solution focused on online delivery and redemption experiences.
-
-
-
-- **[StoredValue Solutions / related enterprise platforms](https://www.storedvalue.com/)**  
-
-  Enterprise stored-value and gift card program technology for retailers and multi-location operators.
-
-
-
-- **[Givex](https://www.givex.com/)**  
-
-  Enterprise gift card, loyalty, and stored-value platform with strong POS connectivity for multi-location merchants.
-
-
-
-- **[Factor4](https://www.factor4.com/)**  
-
-  Gift card and stored-value solutions serving retailers and restaurant groups with activation, balance management, and reporting.
-
-
-
-- **[Paytronix Gift](https://www.paytronix.com/)**  
-
-  Restaurant and retail gift card software covering digital and physical cards, activation, and loyalty integration.
-
-
-
-- **[Square Gift Cards](https://squareup.com/us/en/software/gift-cards)**  
-
-  Digital and physical gift cards tightly integrated with Square POS, payments, and online ordering for Square merchants.
-
-
-
-- **[Toast Gift Cards](https://pos.toasttab.com/)**  
-
-  Restaurant-focused gift card issuance and redemption integrated with Toast POS, online ordering, and guest tools.
-
-
-
-- **[Yiftee](https://www.yiftee.com/)**  
-
-  Digital gifting platform enabling branded gift cards and community/local business gifting programs.
+| Platform | Description | Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[VoucherCart](https://www.vouchercart.com/)** | Gift voucher and gift card commerce platform popular with hospitality, leisure, and multi-venue businesses for branded storefronts and redemption reporting. | Starts at **$40/month** (Business Plan) or **$120/month** (Pro Plan) + **4% commission** per voucher sold | **No free tier or trial** (0 days; product demo available upon request; 1 month free credit offered via merchant referral program) |
+| **[Gift Up!](https://giftup.com/)** | Easy-to-use digital and printable gift card/voucher software for online sales, redemption, and POS integrations aimed at SMBs. | **3.49% per card sold** (min. $0.50 fee; 1.99% for complimentary cards) on pay-as-you-go; prepaid volume bundles start at **$49/month** (up to ~45% discount) + standard gateway fees (e.g., Stripe 2.9% + 30¢) | **Free forever plan** ($0/month subscription with unlimited cards, storefronts, and POS integrations; only pay the 3.49% transaction fee upon actual card sales) |
+| **[GiftFly](https://www.giftfly.com/)** | Digital gifting and gift card solution focused on online delivery and redemption experiences. | **$0/month platform fee**; convenience fee of **3.99%** (cards ≤$20) or **3.99% + $0.99** (cards >$20) (can be passed to buyer) + standard Stripe 2.9% + 30¢ processing (or $0.03 per $1 sold on Clover app) | **Free forever plan** ($0/month platform cost with unlimited gift card creation/sales, and up to 5,000 free promotional/marketing emails per month) |
+| **[StoredValue Solutions (SVS)](https://www.storedvalue.com/)** | Enterprise stored-value and gift card program technology for retailers and multi-location operators. | Enterprise starting tier typically starts at **$500–$1,000/month** platform fee + **$0.05–$0.15 per transaction / card issuance** (scaled by annual volume commitments) | **No free tier or public trial** (0 days; guided enterprise sandbox and pilot testing provided during RFP / onboarding process) |
+| **[Givex](https://www.givex.com/)** | Enterprise gift card, loyalty, and stored-value platform with strong POS connectivity for multi-location merchants. | Starts from **~$99/month** (or **$14.95–$39/month per terminal** for POS add-on gift card module) + physical card production (**$0.50–$1.20/card**) and **$0.05–$0.10/transaction** fee | **No free tier or trial** (0 days; 1-on-1 live product demo provided by sales engineers) |
+| **[Factor4](https://www.factor4.com/)** | Gift card and stored-value solutions serving retailers and restaurant groups with activation, balance management, and reporting. | Starts at **$14.95/month** (Clover POS app with unlimited transactions) or flat **$29/month** direct SMB plan (or 3.5% + $0.50 per card issuance via Payanywhere) | **30-day free trial** (available via Clover/POS app marketplaces with full features and unlimited card transactions; converts to $14.95/mo) |
+| **[Paytronix Gift](https://www.paytronix.com/)** | Restaurant and retail gift card software covering digital and physical cards, activation, and loyalty integration. | Multi-unit enterprise plans start at **~$250–$500/month** per brand (or **$50–$100/month per location** add-on for restaurant chains) + card fulfillment fees | **No free tier or public trial** (0 days; personalized live system demonstration and sandbox testing upon enterprise discovery) |
+| **[Square Gift Cards](https://squareup.com/us/en/software/gift-cards)** | Digital and physical gift cards tightly integrated with Square POS, payments, and online ordering for Square merchants. | **$0/month** for digital eGift cards (+ standard 2.9% + 30¢ payment processing fee per online sale); physical customized gift cards start at **$0.80–$2.00 per card** ($40 for starter pack of 20 cards) | **Free forever tier** for eGift cards ($0/month, unlimited eGift card creation, online storefront, balance tracking, and in-store POS redemptions across all locations) |
+| **[Toast Gift Cards](https://pos.toasttab.com/)** | Restaurant-focused gift card issuance and redemption integrated with Toast POS, online ordering, and guest tools. | **$50/month per location** (or bundled in Marketing/Loyalty suite from **$185/month**) + physical card manufacturing (**$0.45–$1.10/card**) and standard card processing rates | **No standalone free tier; 30-day free trial** when bundled with Toast POS promotional restaurant onboarding packages (full feature access for 1 location) |
+| **[Yiftee](https://www.yiftee.com/)** | Digital gifting platform enabling branded gift cards and community/local business gifting programs. | **$29.95/month** for single merchant location (+ **$12/month per additional location**) for Merchant & Franchise programs; **$0/month** for Community Cards (buyers pay $1 + 5% eDelivery fee) | **10-day free trial** with full platform access for Merchant & Franchise programs; **Free forever** for Community Card organizers/merchants ($0/month, unlimited cards and participating merchants) |
 
 
 
